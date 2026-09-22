@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <title>NyatiDraw sample study</title>
+  <desc>Original vector sample, adapted from the NyatiDraw product site's editor study. Imported as a PNG for the real editor screenshot.</desc>
+  <defs><pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".6" fill="#424242" opacity=".25"/><circle cx="5" cy="5" r=".8" fill="#424242" opacity=".19"/></pattern></defs>
+  <rect width="960" height="640" fill="#f4f2e9"/>
+  <text x="48" y="58" fill="#57584c" font-family="monospace" font-size="15" letter-spacing="3">A SMALL STUDY / 001</text>
+  <path d="M48 78H912" stroke="#c4c5b7"/>
+  <g transform="translate(-80,-110) scale(1.6)">
+    <path d="M219 327q21-29 56-22m-69 39q102 45 297-11M247 355q98 18 189-3" fill="none" stroke="#888781" stroke-width="1.8" opacity=".55"/>
+    <path d="M271 281q-24-42 1-75l-12-45q26 1 44 25 48-29 95-1 13-29 38-31l-7 54q29 47-1 82-5 41-15 55-26 13-57 1-37 16-63 1-18-24-23-65z" fill="#d8d6c9" stroke="#454643" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M271 281q-24-42 1-75l-12-45q26 1 44 25 48-29 95-1 13-29 38-31l-7 54q29 47-1 82-5 41-15 55-26 13-57 1-37 16-63 1-18-24-23-65z" fill="url(#grain)"/>
+    <path d="M273 172l5 26 17-7m111 3 20-27-1 35M299 290q4 26 4 45m102-48-3 48M431 298q47 16 57-9 11-29-4-34-12-4-15 11" fill="none" stroke="#53544e" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M296 240q11-10 19 0m74-1q10-11 19 0" fill="none" stroke="#33352f" stroke-width="3" stroke-linecap="round"/>
+    <path d="M345 252h12l-6 6z" fill="#56574f"/><path d="M351 258q-9 12-16 2m16-2q8 11 15 1" fill="none" stroke="#56574f" stroke-width="2" stroke-linecap="round"/>
+    <path d="M310 267l-21-3m23 10-21 6m96-12 24-6m-23 13 23 4M281 314l-4 11m8-8-3 11m137-12 3 9" fill="none" stroke="#66675e" stroke-width="1.3"/>
+    <path d="M252 152q88-58 189 6m-190 44q-44 101 34 151m165-142q29 103-31 152" fill="none" stroke="#8d8e82" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
+  </g>
+  <g fill="none" stroke="#8d8e82" stroke-width="2" stroke-linecap="round">
+    <path d="M750 170q40-22 74 6M750 183q32-16 64 0M750 196q40-22 74 6"/>
+    <path d="M752 246q8-9 16 1t16-1 16 1 16-1M752 263q8-9 16 1t16-1 16 1 16-1"/>
+    <path d="M730 371q-50 0-67-46m-3 15 3-15 16 6"/>
+  </g>
+  <text x="740" y="390" fill="#68695f" font-family="monospace" font-size="17">rough, for now.</text>
+  <g transform="translate(48 548)"><rect width="36" height="36" fill="#34352f"/><rect x="46" width="36" height="36" fill="#888b77"/><rect x="92" width="36" height="36" fill="#d8d6c9"/><rect x="138" width="36" height="36" fill="#ddeba0"/></g>
+  <text x="912" y="579" text-anchor="end" fill="#77796b" font-family="monospace" font-size="14">NYATIDRAW / SAMPLE IMAGE</text>
+</svg>
