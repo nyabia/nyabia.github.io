@@ -3,8 +3,9 @@
 **sftblw's AI-generated slop products**
 
 [Nyabia 홈페이지](https://nyabia.github.io/)의 정적 소스입니다.
-브랜드 소개와 현재 공개 제품만 안내합니다. 기능·다운로드·버전 정보는
-[NyatiDraw 제품 페이지](https://nyabia.github.io/nyatidraw/)에서 관리합니다.
+브랜드 소개와 공개 제품을 안내합니다. 기능·다운로드·버전 정보는
+[NyatiDraw](https://nyabia.github.io/nyatidraw/)와
+[NyatiLake](https://nyabia.github.io/nyatilake/)의 제품 페이지에서 관리합니다.
 
 ## 편집과 확인
 
@@ -19,9 +20,15 @@
 변경 후 PC·모바일 화면, 키보드 탐색, 외부 링크와 실제 Pages 배포를 확인합니다.
 화면 배치만 검사하는 자동 테스트 모음은 두지 않습니다.
 
+새 제품은 `index.html`의 `.catalog`에 `article.product`를 추가하고,
+제품 바로가기에서 새 `id`로 연결합니다. 아이콘과 화면 이미지는 `assets/`에
+넣고 배포 워크플로의 공개 파일 목록에 추가합니다. 열 수는 화면 폭에 맞춰 바뀝니다.
+
 `assets/nyatidraw-editor.png`는 웹 실험판에서 샘플 PNG를 연 실제 캡처입니다.
 `assets/sample-study.svg`는 기존 NyatiDraw 소개용 벡터 그림을 바탕으로 만든
 샘플 원본으로, 캡처의 그림을 앱에서 직접 그렸다고 주장하지 않습니다.
+`assets/nyatilake.svg`와 `assets/nyatilake-timeline.webp`는 NyatiLake 제품
+페이지의 아이콘과 예시 계정으로 구성한 타임라인입니다.
 개인 그림·계정 정보·로컬 경로가 있는 화면은 사용하지 않습니다.
 
 Nyabia의 심벌은 고양이 코끝에 앉은 나비입니다. `assets/mark.svg`를 원본으로

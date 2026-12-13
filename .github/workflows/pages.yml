@@ -35,7 +35,9 @@ jobs:
         run: |
           mkdir -p _site/assets
           cp index.html styles.css .nojekyll _site/
-          cp assets/mark.svg assets/mark.png assets/share-card.png assets/nyatidraw.svg assets/nyatidraw-editor.png _site/assets/
+          cp assets/mark.svg assets/mark.png assets/share-card.png _site/assets/
+          cp assets/nyatidraw.svg assets/nyatidraw-editor.png _site/assets/
+          cp assets/nyatilake.svg assets/nyatilake-timeline.webp _site/assets/
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
